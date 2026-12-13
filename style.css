@@ -1,0 +1,60 @@
+nav{
+    background-color: #f8f8f8;
+    padding: 10px;
+    text-align: center;
+}
+nav a{
+    text-decoration: none;
+    color: #333;
+    margin: 0 10px;
+}
+nav a:hover{
+    color: #007BFF;
+}
+nav a.active{
+    font-weight: bold;
+    color: #007BFF;
+}
+nav a:focus{
+    outline: none;
+    box-shadow: 0 0 5px #007BFF;
+} nav a:visited{
+    color: #555;
+} nav a:link{
+    color: #333;
+}   
+nav li{
+    display: inline-block;
+    margin: 0 10px;
+}
+main{
+    padding: 20px;
+}
+input[type="text"], input[type="submit"]{
+    padding: 5px;
+    margin: 5px;
+}
+button{
+    padding: 5px 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+h1, h2, h3{
+    color: #333;
+}
+section{
+    margin-bottom: 20px;
+}
+.recipe{
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+    max-width: 300px;
+
+}
+img{
+    width: 100%;
+    height: auto;
+}
